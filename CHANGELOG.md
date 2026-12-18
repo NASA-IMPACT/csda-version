@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.5](https://github.com/team-odsi/csda-version/compare/v0.4.4...v0.4.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* point csda-version.txt lookup at team-odsi org ([#110](https://github.com/team-odsi/csda-version/issues/110)) ([488e475](https://github.com/team-odsi/csda-version/commit/488e47535a9ce97b54f7f0c6a73f8bd6a63e46a7))
+
 ## [0.4.4](https://github.com/NASA-IMPACT/csda-version/compare/v0.4.3...v0.4.4) (2026-11-26)
 
 
