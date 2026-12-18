@@ -8,7 +8,7 @@ To use with [release-please](https://github.com/googleapis/release-please):
   steps:
     - name: CSDA Version
       id: csda-version
-      uses: NASA-IMPACT/csda-version@<hash-version> # hash-version is recommended for extra security 
+      uses: team-odsi/csda-version@<hash-version> # hash-version is recommended for extra security 
     - uses: googleapis/release-please-action@<hash-version> # hash-version is recommended for extra security
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
