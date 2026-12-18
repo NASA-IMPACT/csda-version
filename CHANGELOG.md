@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.6](https://github.com/team-odsi/csda-version/compare/v0.4.5...v0.4.6) (2026-12-18)
+
+
+### Chores
+
+* bump version to 27.1.5 ([#109](https://github.com/team-odsi/csda-version/issues/109)) ([24f93d7](https://github.com/team-odsi/csda-version/commit/24f93d7b22a3bdb4150cbfbd4c555a20263d255e))
+
 ## [0.4.5](https://github.com/team-odsi/csda-version/compare/v0.4.4...v0.4.5) (2026-12-18)
 
 
